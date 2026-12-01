@@ -1,11 +1,12 @@
 Package: kriens
 Type: Package
 Title: Continuation Passing Style Development
-Version: 0.1
-Date: 2015-11-30
-Author: Matteo Provenzano
+Version: 0.1.9001
+Authors@R: person("Matteo", "Provenzano", role = c("aut", "cre"), email = "matteo.provenzano@alephdue.com")
+Author: Matteo Provenzano [aut, cre]
 Maintainer: Matteo Provenzano <matteo.provenzano@alephdue.com>
 Description: Provides basic functions for Continuation-Passing Style development.
+    Compatibility updates by Renova.
 License: BSD_3_clause + file LICENSE
 URL: http://www.alephdue.com
 LazyData: TRUE

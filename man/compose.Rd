@@ -9,7 +9,7 @@ It allows to compose two functions of the form \code{f(x, ret)} and \code{g(x, r
 It implements the composition operator of the Continuation category.
 
 The the composition has the following properties:
-\enumerate{
+\describe{
  \item{Associativity:}{ \eqn{h \circ (f \circ g) = ( h \circ g) \circ f}{h . (f . g) = ( h . g) . f}}
  \item{Unity:}{ \eqn{f \circ identity2 = f = identity2 \circ f}{f . identity2 = f = identity2 . f}}
 }
